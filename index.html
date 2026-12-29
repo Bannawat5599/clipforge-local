@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ClipForge Local — Stop Paying $99/mo for AI Shorts Tools</title>
+<meta name="description" content="Generate 1080x1920 faceless YouTube Shorts, TikToks & Reels 100% offline on your laptop. Neural AI voiceover, kinetic captions, procedural SFX — $39 once, $0/month forever." />
+<meta property="og:title" content="ClipForge Local — Stop Paying $99/mo for AI Shorts Tools" />
+<meta property="og:description" content="100% offline 1080x1920 AI Shorts & Kinetic Caption Studio powered by Apache 2.0 Kokoro-82M + FFmpeg. Pay $39 once, $0/mo forever." />
+<meta property="og:type" content="website" />
+<style>
+  :root { --bg:#050811; --surface:#0d1425; --border:#1e2d4a; --cyan:#38bdf8; --amber:#f59e0b; --green:#34d399; --red:#fb7185; --text:#f8fafc; --muted:#94a3b8; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif; }
+  html { scroll-behavior:smooth; }
+  body { background:radial-gradient(circle at 50% -10%,#10244a 0%,var(--bg) 52%); color:var(--text); line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:20px 24px; max-width:1120px; margin:0 auto; }
+  .brand { font-size:20px; font-weight:900; letter-spacing:-0.4px; display:flex; align-items:center; gap:10px; }
+  .brand .tag { font-size:11px; color:var(--cyan); background:rgba(56,189,248,0.12); border:1px solid rgba(56,189,248,0.35); padding:3px 9px; border-radius:999px; }
+  .nav-cta { background:var(--cyan); color:#04101f; font-weight:800; padding:10px 18px; border-radius:10px; font-size:14px; }
+  .hero { text-align:center; padding:72px 0 56px; }
+  .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--green); background:rgba(52,211,153,0.1); border:1px solid rgba(52,211,153,0.3); padding:7px 16px; border-radius:999px; margin-bottom:24px; }
+  h1 { font-size:clamp(38px,6vw,66px); font-weight:900; line-height:1.07; letter-spacing:-1.8px; max-width:900px; margin:0 auto 22px; }
+  h1 .hl-cyan { background:linear-gradient(90deg,#38bdf8,#818cf8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+  h1 .hl-amber { color:var(--amber); }
+  .sub { font-size:clamp(16px,2.2vw,20px); color:var(--muted); max-width:690px; margin:0 auto 36px; }
+  .cta-row { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
+  .btn-main { background:linear-gradient(135deg,#38bdf8,#2563eb); color:#fff; font-weight:800; font-size:17px; padding:16px 32px; border-radius:14px; box-shadow:0 14px 40px rgba(56,189,248,0.35); }
+  .btn-ghost { background:rgba(255,255,255,0.04); border:1px solid var(--border); color:var(--text); font-weight:700; font-size:16px; padding:16px 26px; border-radius:14px; }
+  .trust-row { display:flex; justify-content:center; gap:28px; flex-wrap:wrap; margin-top:28px; font-size:13px; color:var(--muted); font-weight:600; }
+  .calc-box { background:linear-gradient(180deg,rgba(17,27,49,0.92),rgba(10,16,30,0.95)); border:1px solid var(--border); border-radius:24px; padding:36px; margin:36px auto 72px; box-shadow:0 30px 80px rgba(0,0,0,0.55); }
+  .calc-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:center; }
+  .calc-title { font-size:24px; font-weight:800; margin-bottom:8px; }
+  .sub-item { display:flex; justify-content:space-between; align-items:center; padding:12px 14px; border:1px solid #1e2d4a; border-radius:12px; margin-top:10px; background:#070d1b; cursor:pointer; }
+  .sub-item label { display:flex; align-items:center; gap:10px; font-weight:600; font-size:14px; cursor:pointer; }
+  .sub-price { color:var(--red); font-weight:800; font-size:14px; }
+  .savings-card { background:#060b16; border:1px solid rgba(56,189,248,0.35); border-radius:18px; padding:28px; text-align:center; }
+  .burn-num { font-size:46px; font-weight:900; color:var(--red); line-height:1.1; }
+  .save-num { font-size:44px; font-weight:900; color:var(--green); line-height:1.1; margin-top:6px; }
+  .small-lbl { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--muted); font-weight:700; }
+  .sec-head { text-align:center; margin-bottom:40px; }
+  .sec-head h2 { font-size:clamp(28px,4vw,42px); font-weight:900; letter-spacing:-1px; margin-bottom:10px; }
+  .sec-head p { color:var(--muted); max-width:620px; margin:0 auto; }
+  .feat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:84px; }
+  .feat { background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:26px; }
+  .feat .ico { font-size:28px; margin-bottom:12px; }
+  .feat h3 { font-size:18px; font-weight:800; margin-bottom:8px; }
+  .feat p { font-size:14px; color:var(--muted); }
+  .price-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:880px; margin:0 auto 84px; }
+  .p-card { background:var(--surface); border:1px solid var(--border); border-radius:22px; padding:34px; display:flex; flex-direction:column; justify-content:space-between; }
+  .p-card.pop { border:2px solid var(--cyan); background:linear-gradient(180deg,rgba(16,35,68,0.9),rgba(11,18,34,0.95)); position:relative; }
+  .pop-tag { position:absolute; top:-13px; right:24px; background:var(--cyan); color:#04101f; font-size:11px; font-weight:900; padding:4px 12px; border-radius:999px; }
+  .p-amt { font-size:48px; font-weight:900; margin:14px 0 4px; letter-spacing:-1.5px; }
+  .p-amt span { font-size:16px; color:var(--muted); font-weight:600; }
+  .p-list { list-style:none; margin:22px 0 28px; }
+  .p-list li { margin-bottom:11px; font-size:14px; color:#e2e8f0; }
+  .p-btn { text-align:center; display:block; padding:15px; border-radius:12px; font-weight:800; font-size:16px; }
+  .p-btn.primary { background:linear-gradient(135deg,#38bdf8,#2563eb); color:#fff; }
+  .p-btn.amber { background:rgba(245,158,11,0.14); border:1px solid var(--amber); color:var(--amber); }
+  .faq { max-width:780px; margin:0 auto 80px; }
+  .faq-item { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px 24px; margin-bottom:12px; }
+  .faq-item h4 { font-size:16px; font-weight:800; margin-bottom:6px; color:var(--cyan); }
+  .faq-item p { font-size:14px; color:var(--muted); }
+  footer { border-top:1px solid var(--border); padding:34px 24px; text-align:center; font-size:13px; color:var(--muted); }
+  @media (max-width:820px) { .calc-grid,.feat-grid,.price-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">⚡ ClipForge Local <span class="tag">v1.0</span></div>
+  <a href="#pricing" class="nav-cta">Get Lifetime Kit — $39</a>
+</nav>
+<div class="wrap">
+  <section class="hero">
+    <div class="eyebrow">● 100% Offline Desktop Web Studio • Zero Monthly Subscriptions</div>
+    <h1>Stop Paying <span class="hl-amber">$99/Month</span> for <span class="hl-cyan">AI Shorts Tools.</span></h1>
+    <p class="sub">Generate broadcast-ready <strong>1080×1920 Shorts, Reels &amp; TikToks</strong> right on your own laptop — with offline neural voiceovers, word-by-word kinetic captions, and procedural sound design. <strong>Pay once. Render unlimited videos forever.</strong></p>
+    <div class="cta-row">
+      <a href="#pricing" class="btn-main">⚡ Own ClipForge Local ($39 Once)</a>
+      <a href="#calculator" class="btn-ghost">Calculate Your Savings ↓</a>
+    </div>
+    <div class="trust-row"><span>✓ Runs on Windows &amp; Mac</span><span>✓ Commercial-Safe Apache 2.0 Voice Engine</span><span>✓ Zero Watermarks • Zero Cloud Credits</span></div>
+  </section>
+  <section id="calculator" class="calc-box">
+    <div class="calc-grid">
+      <div>
+        <div class="calc-title">How much are cloud AI subscriptions costing you every year?</div>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:14px;">Toggle the monthly creator tools you currently pay for:</p>
+        <div class="sub-item"><label><input type="checkbox" class="sub-chk" value="22" checked /> Cloud AI Voiceover (ElevenLabs)</label><span class="sub-price">$22/mo</span></div>
+        <div class="sub-item"><label><input type="checkbox" class="sub-chk" value="29" checked /> Kinetic Captions App (Submagic / OpusClip)</label><span class="sub-price">$29/mo</span></div>
+        <div class="sub-item"><label><input type="checkbox" class="sub-chk" value="35" checked /> Faceless Cloud Renderer (InVideo / Crayo)</label><span class="sub-price">$35/mo</span></div>
+        <div class="sub-item"><label><input type="checkbox" class="sub-chk" value="15" checked /> Stock SFX &amp; Audio Subscription</label><span class="sub-price">$15/mo</span></div>
+      </div>
+      <div class="savings-card">
+        <div class="small-lbl">Your Cloud Subscriptions / Year</div>
+        <div class="burn-num" id="burnYr">$1,212</div>
+        <div style="height:1px;background:#1e2d4a;margin:20px 0;"></div>
+        <div class="small-lbl">Year-1 Savings with ClipForge Local ($39 Once)</div>
+        <div class="save-num" id="saveYr">$1,173</div>
+        <p style="font-size:13px;color:var(--muted);margin-top:12px;">Zero API keys. Zero credit limits. Unlimited 1080×1920 MP4 exports on your own CPU.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><h2>Everything You Need to Ship High-Retention Shorts</h2><p>Built from a real production pipeline — packaged into a clean 1-click local studio.</p></div>
+    <div class="feat-grid">
+      <div class="feat"><div class="ico">🎙️</div><h3>6 Offline Neural Voices</h3><p>Powered by Apache 2.0 Kokoro-82M. Studio US &amp; UK narration with zero API keys or token fees.</p></div>
+      <div class="feat"><div class="ico">🔥</div><h3>5 Kinetic Subtitle Styles</h3><p>Word-by-word active-word highlighting (Hormozi Amber, Cyber Cyan, Finance Emerald &amp; more) + .srt export.</p></div>
+      <div class="feat"><div class="ico">🔊</div><h3>Zero-Copyright SFX Engine</h3><p>Procedural Frame-0 sub-bass impact hits, cut air whooshes &amp; subtle 118 BPM tech pulses — zero Content ID risk.</p></div>
+      <div class="feat"><div class="ico">🎥</div><h3>Frame-0 Hook &amp; Motion Engine</h3><p>Giant scroll-stopping Frame-0 headlines, 6-frame zoom kicks, smooth Ken Burns motion &amp; dark blueprint studio backdrops.</p></div>
+      <div class="feat"><div class="ico">💻</div><h3>1-Click Local Studio GUI</h3><p>Runs locally in your browser at localhost:8765. Paste script, drop images, pick preset, click Render.</p></div>
+      <div class="feat"><div class="ico">🔐</div><h3>100% Private &amp; Unlimited</h3><p>Your scripts, images, and MP4s never leave your machine. Render 10 or 10,000 videos — $0/month forever.</p></div>
+    </div>
+  </section>
+  <section id="pricing">
+    <div class="sec-head"><h2>Simple, Honest One-Time Pricing</h2><p>No subscriptions. No hidden API fees. Instant source + 1-click launcher.</p></div>
+    <div class="price-grid">
+      <div class="p-card pop">
+        <div class="pop-tag">MOST POPULAR • LAUNCH OFFER</div>
+        <div>
+          <h3 style="font-size:22px;font-weight:900;">ClipForge Local Studio Kit</h3>
+          <p style="color:var(--muted);font-size:14px;margin-top:4px;">For solo creators &amp; faceless channel builders</p>
+          <div class="p-amt">$39 <span>one-time USD</span></div>
+          <ul class="p-list">
+            <li>✅ Full ClipForge Local v1.0 Studio App (Windows &amp; Mac)</li>
+            <li>✅ 1-Click Windows Launcher (START_CLIPFORGE.bat)</li>
+            <li>✅ 6 Commercial-Safe Offline Neural Voices (Kokoro-82M)</li>
+            <li>✅ 5 Kinetic Subtitle Presets + SRT Exporter</li>
+            <li>✅ Zero-Copyright Procedural SFX Engine</li>
+            <li>✅ Viral Hook Script Templates + Full Python Source Code</li>
+          </ul>
+        </div>
+        <a href="https://github.com/Bannawat5599/clipforge-local/issues/new?title=Order%20Request%3A%20ClipForge%20Local%20Studio%20Kit%20(%2439)&body=Hi!%20I%27d%20like%20to%20order%20ClipForge%20Local%20v1.0%20Studio%20Kit%20(%2439%20one-time).%0A%0AOS%20(Windows%2FMac%2FLinux)%3A%20%0AContact%20Email%3A%20" target="_blank" rel="noopener" class="p-btn primary">⚡ Get ClipForge Local — $39</a>
+      </div>
+      <div class="p-card">
+        <div>
+          <h3 style="font-size:22px;font-weight:900;">Done-For-You Channel Engine</h3>
+          <p style="color:var(--muted);font-size:14px;margin-top:4px;">For agencies, coaches &amp; brands (5 slots/month)</p>
+          <div class="p-amt">$299 <span>one-time USD</span></div>
+          <ul class="p-list">
+            <li>✅ Everything in ClipForge Local Studio Kit</li>
+            <li>✅ Custom Branded Visual Theme, Fonts &amp; Color Palette</li>
+            <li>✅ Automated YouTube Data API v3 Batch Uploader Setup</li>
+            <li>✅ 10 Ready-to-Post Broadcast Shorts Rendered for Your Niche</li>
+            <li>✅ Direct Setup &amp; Walkthrough Support</li>
+          </ul>
+        </div>
+        <a href="https://github.com/Bannawat5599/clipforge-local/issues/new?title=DFY%20Slot%20Reservation%3A%20Custom%20Channel%20Engine%20(%24299)&body=Hi!%20I%27d%20like%20to%20reserve%201%20of%205%20Done-For-You%20Channel%20Engine%20slots%20(%24299).%0A%0ANiche%20%2F%20Brand%3A%20%0AContact%20Email%3A%20" target="_blank" rel="noopener" class="p-btn amber">🚀 Reserve 1 of 5 DFY Slots — $299</a>
+      </div>
+    </div>
+  </section>
+  <section class="faq">
+    <div class="sec-head"><h2>Frequently Asked Questions</h2></div>
+    <div class="faq-item"><h4>Do I need a GPU or paid ElevenLabs/OpenAI API key?</h4><p>No! ClipForge Local runs on any standard Windows or Mac CPU with 8GB+ RAM using quantized Apache 2.0 Kokoro-82M neural speech models and FFmpeg. Zero API keys required.</p></div>
+    <div class="faq-item"><h4>Can I monetize videos made with ClipForge Local?</h4><p>Yes — the bundled Kokoro-82M voice model (Apache 2.0), FFmpeg encoder, and procedural SFX are commercial-safe. Always supply original scripts and original/licensed visuals.</p></div>
+  </section>
+</div>
+<footer>ClipForge Local v1.0 • Local-First Creator Software • Zero Subscriptions • Apache 2.0 Voice &amp; FFmpeg</footer>
+<script>
+function updateCalc(){let m=0;document.querySelectorAll('.sub-chk:checked').forEach(c=>m+=parseFloat(c.value));const y=m*12;document.getElementById('burnYr').textContent='$'+y.toLocaleString();document.getElementById('saveYr').textContent='$'+Math.max(0,y-39).toLocaleString();}
+document.querySelectorAll('.sub-chk').forEach(c=>c.addEventListener('change',updateCalc));updateCalc();
+</script>
+</body>
+</html>

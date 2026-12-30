@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>รับผลิตวิดีโอสั้นระดับไวรัล (Shorts / Reels / TikTok) — Unseen Logic Studio</title>
+<style>
+  :root {
+    --bg: #070b14; --card: #101727; --card2: #162036; --border: #243352;
+    --text: #eef4ff; --muted: #98aac7; --cyan: #22d3ee; --orange: #f97316;
+    --green: #22c55e; --gold: #fbbf24;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
+  .nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+  .logo { font-weight: 800; font-size: 18px; letter-spacing: .4px; }
+  .logo span { color: var(--cyan); }
+  .draft-pill { background: rgba(249,115,22,.16); color: #fb923c; border: 1px solid rgba(249,115,22,.5); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+
+  .hero { text-align: center; padding: 48px 10px 36px; }
+  .eyebrow { display: inline-block; background: rgba(34,211,238,.12); color: var(--cyan); border: 1px solid rgba(34,211,238,.4); padding: 5px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 16px; }
+  h1 { font-size: clamp(28px, 4.6vw, 48px); line-height: 1.2; margin: 0 auto 16px; max-width: 860px; }
+  h1 em { font-style: normal; color: var(--cyan); }
+  .sub { color: var(--muted); font-size: 17px; max-width: 720px; margin: 0 auto 28px; }
+  .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 800; padding: 13px 24px; border-radius: 10px; font-size: 15px; transition: .15s; }
+  .btn-primary { background: linear-gradient(135deg, #06b6d4, #2563eb); color: #fff; box-shadow: 0 8px 28px rgba(6,182,212,.3); }
+  .btn-secondary { background: var(--card2); color: var(--text); border: 1px solid var(--border); }
+  .btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 28px 0 42px; }
+  @media (max-width: 780px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+  .stat strong { display: block; font-size: 24px; color: var(--cyan); }
+  .stat span { font-size: 13px; color: var(--muted); }
+
+  .section-title { font-size: 26px; margin: 44px 0 10px; text-align: center; }
+  .section-sub { color: var(--muted); text-align: center; margin: 0 0 28px; }
+
+  .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 900px) { .pricing { grid-template-columns: 1fr; } }
+  .plan {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+    display: flex; flex-direction: column; gap: 14px; position: relative;
+  }
+  .plan.featured { border-color: var(--cyan); background: linear-gradient(180deg, #13223a, #101727); box-shadow: 0 12px 36px rgba(34,211,238,.16); }
+  .popular { position: absolute; top: -12px; right: 18px; background: var(--orange); color: #fff; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .plan h3 { margin: 0; font-size: 19px; }
+  .price { font-size: 34px; font-weight: 900; color: #fff; }
+  .price small { font-size: 14px; color: var(--muted); font-weight: 600; }
+  .save { color: var(--green); font-size: 13px; font-weight: 700; margin-top: -8px; }
+  ul.feats { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: #dbe6f8; flex: 1; }
+  ul.feats li::before { content: "✓ "; color: var(--green); font-weight: 900; }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
+  .box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+  .box h4 { margin: 0 0 8px; color: var(--cyan); font-size: 16px; }
+  .box p { margin: 0; font-size: 14px; color: var(--muted); }
+
+  .order-box {
+    margin-top: 44px; background: linear-gradient(135deg, #111f36, #141c2e);
+    border: 1px solid rgba(34,211,238,.5); border-radius: 18px; padding: 28px; text-align: center;
+  }
+  .contact-placeholder {
+    display: inline-block; margin: 12px 0; padding: 10px 18px; border-radius: 10px;
+    background: rgba(251,191,36,.12); border: 1px dashed var(--gold); color: #fde68a; font-weight: 700;
+  }
+  .cross-sell {
+    margin-top: 28px; background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;
+  }
+  footer { margin-top: 44px; text-align: center; color: var(--muted); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <div class="logo">UNSEEN <span>LOGIC</span> STUDIO</div>
+    <a class="btn btn-primary" style="padding:7px 14px;font-size:13px;" href="https://line.me/ti/p/~godjilaza" target="_blank">💬 แอด LINE: godjilaza</a>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow">🔥 ปั้นคลิปสั้นหยุดนิ้วคนดู สำหรับธุรกิจ แบรนด์ และครีเอเตอร์</div>
+    <h1>เปลี่ยนไอเดียธุรกิจเป็น <em>คลิปสั้น 9:16 สไตล์สารคดีไวรัล</em><br/>ส่งงานไวใน 24 ชั่วโมง</h1>
+    <p class="sub">
+      ตัดต่อจังหวะเร็วทุก 2.5–3 วินาที ผสมวิดีโอจริง ภาพจริง และแอนิเมชันอธิบายเข้าใจใน 30 วินาที
+      พร้อมเสียงพากย์คมชัด ซับไตเติล Kinetic และข้อความพร้อมโพสต์ YouTube Shorts / TikTok / Reels — ถูกลิขสิทธิ์ 100%
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#pricing">ดูแพ็กเกจเริ่มต้น 1,500 บาท</a>
+      <a class="btn btn-secondary" href="https://www.youtube.com/@TheUnseenLogic-j9" target="_blank">ดูผลงานจริงบน YouTube ↗</a>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><strong>1080 × 1920</strong><span>Full HD 9:16 คมชัดทุกแพลตฟอร์ม</span></div>
+    <div class="stat"><strong>24 ชม.</strong><span>ส่งคลิปทดลองแรกพร้อมโพสต์</span></div>
+    <div class="stat"><strong>100%</strong><span>ทรัพย์สินภาพ/เสียงถูกลิขสิทธิ์</span></div>
+    <div class="stat"><strong>0 บาท/เดือน</strong><span>จ่ายตามงาน ไม่มีสัญญาผูกมัด</span></div>
+  </section>
+
+  <h2 id="pricing" class="section-title">แพ็กเกจผลิตวิดีโอสั้น (ราคาโปร่งใส ชัดเจน)</h2>
+  <p class="section-sub">เลือกเริ่มทดลอง 1 คลิปก่อนได้ทันที หากถูกใจค่อยอัปเกรดเป็นแพ็กเกจรายชุด</p>
+
+  <section class="pricing">
+    <div class="plan">
+      <h3>1. ทดลองผลิต (Starter Test)</h3>
+      <div class="price">฿1,500 <small>/ 1 คลิป</small></div>
+      <div class="save">เหมาะสำหรับทดลองคุณภาพงานก่อนสั่งชุดใหญ่</div>
+      <ul class="feats">
+        <li>วิดีโอสั้น 9:16 (1080×1920 Full HD) ความยาว 25–45 วินาที</li>
+        <li>คิด Hook 3 วินาทีแรก + เขียนบทบรรยายต้นฉบับ</li>
+        <li>ผสมฟุตเทจจริง + กราฟิก/แอนิเมชันอธิบาย</li>
+        <li>เสียงพากย์คมชัด (ไทย หรือ อังกฤษ) + ซับไตเติล Kinetic</li>
+        <li>ปรับแก้ไขงานฟรี 1 รอบ (ข้อความ/จังหวะ/ซับไตเติล)</li>
+        <li>ส่งไฟล์ MP4 + SRT + แคปชัน/แฮชแท็ก <strong>ภายใน 24 ชม. หลังได้รับบรีฟและข้อมูลครบถ้วน</strong></li>
+      </ul>
+      <a class="btn btn-primary" style="text-align:center;" href="#order">🔥 สั่งทดลอง 1 คลิป (฿1,500)</a>
+    </div>
+
+    <div class="plan featured">
+      <span class="popular">คุ้มสุด — แนะนำ</span>
+      <h3>2. แพ็กเกจเติบโต (Growth Pack)</h3>
+      <div class="price">฿5,900 <small>/ 5 คลิป</small></div>
+      <div class="save">ประหยัด ฿1,600 (เฉลี่ยเพียง ฿1,180 / คลิป)</div>
+      <ul class="feats">
+        <li>วิดีโอสั้นคุณภาพสูง 5 คลิป แตกต่างทุกหัวข้อไม่ซ้ำเทมเพลต</li>
+        <li>วางโครงสร้าง Hook + Retention Cut ทุก 2.5–3 วินาที</li>
+        <li>ได้ทั้งภาพ/วิดีโอจริงถูกลิขสิทธิ์ + แอนิเมชันประกอบเรื่อง</li>
+        <li>ซับไตเติลเน้นคำสำคัญ + Sound Design เพิ่มความน่าดู</li>
+        <li>ปรับแก้ไขงานฟรี 1 รอบต่อคลิป + <strong>ส่งมอบครบภายใน 3–4 วันทำการ หลังได้รับบรีฟครบถ้วน</strong></li>
+      </ul>
+      <a class="btn btn-primary" style="text-align:center;" href="#order">จองแพ็กเกจ 5 คลิป (฿5,900)</a>
+    </div>
+
+    <div class="plan">
+      <h3>3. แพ็กเกจบุกตลาด (Scale Pack)</h3>
+      <div class="price">฿10,000 <small>/ 10 คลิป</small></div>
+      <div class="save">ประหยัด ฿5,000 (เฉลี่ยเพียง ฿1,000 / คลิป)</div>
+      <ul class="feats">
+        <li>วิดีโอสั้น 10 คลิป ครอบคลุมแผนลงคอนเทนต์ต่อเนื่อง</li>
+        <li>วิเคราะห์หัวข้อและคู่แข่งในตลาดก่อนเริ่มผลิต</li>
+        <li>ออกแบบโทนสี/แบรนด์เฉพาะช่องให้จดจำง่าย</li>
+        <li>ไฟล์ MP4 + SRT + Title/Description/Hashtags ครบทุกคลิป</li>
+        <li>ปรับแก้ไขงานฟรี 1 รอบต่อคลิป + <strong>ส่งมอบครบภายใน 7 วันทำการ หลังได้รับบรีฟครบถ้วน</strong></li>
+      </ul>
+      <a class="btn btn-secondary" style="text-align:center;" href="#order">จองแพ็กเกจ 10 คลิป (฿10,000)</a>
+    </div>
+  </section>
+
+  <h2 class="section-title">ตัวอย่างรูปแบบงานที่เราผลิตจริง</h2>
+  <p class="section-sub">ตัวอย่างแนวคอนเทนต์และระบบผลิตจริงจากช่อง Unseen Logic (ถูกลิขสิทธิ์ ไม่มีลายน้ำ)</p>
+
+  <section class="grid-2">
+    <div class="box">
+      <h4>🏀 ตัวอย่างงานจริง #1 — ฟิสิกส์กีฬา 9:16 (1080×1920 • 27–33 วินาที)</h4>
+      <p>ตัดต่อจังหวะเร็วพร้อมกราฟิกอธิบายและซับไตเติลอ่านง่าย เผยแพร่จริงแล้วบนช่อง Unseen Logic:</p>
+      <p style="margin-top:10px;">
+        <a href="https://www.youtube.com/shorts/4vduu9RKKQg" target="_blank" style="color:#22d3ee;">▶ ดูคลิป Golf Ball Dimples (0:27, 1080×1920) ↗</a><br/>
+        <a href="https://www.youtube.com/shorts/-xMkDxoE0Ws" target="_blank" style="color:#22d3ee;">▶ ดูคลิป F1 Upside Down (0:33, 1080×1920) ↗</a>
+      </p>
+    </div>
+    <div class="box">
+      <h4>🏢 ตัวอย่างแนวธุรกิจ &amp; สินค้า (Faceless Explainer • 1080×1920 • 25–45 วินาที)</h4>
+      <p>เหมาะกับเจ้าของธุรกิจที่ไม่สะดวกออกกล้องหรืออัดเสียงเอง เปลี่ยนจุดเด่นสินค้า/บริการให้เป็นคลิปสั้นเล่าเรื่องน่าติดตาม ตัดต่อไวทุก 2.5–3 วิ พร้อม Call-to-Action ชัดเจน และส่งมอบใน 24 ชม. หลังได้รับข้อมูลครบถ้วน</p>
+    </div>
+  </section>
+
+  <section id="order" class="order-box">
+    <h2 style="margin:0 0 8px;">🔥 เริ่มต้นง่ายที่สุด: สั่งทดลอง 1 คลิป เพียง ฿1,500</h2>
+    <p style="color:var(--muted);margin:0 0 12px;">แจ้งหัวข้อธุรกิจ/สินค้า + ลิงก์อ้างอิง -> ยืนยันบรีฟครบ -> ส่งมอบไฟล์ MP4 + SRT พร้อมโพสต์ภายใน 24 ชม. (แก้ฟรี 1 รอบ | โอนตรงบัญชีกสิกรไทย / PromptPay)</p>
+    <div class="contact-placeholder" style="border-color:#22c55e;background:rgba(34,197,94,.14);color:#86efac;">
+      💬 LINE ID: <strong style="font-size:18px;color:#fff;">godjilaza</strong>
+    </div>
+    <div style="margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+      <a class="btn btn-primary" style="background:linear-gradient(135deg,#16a34a,#059669);" href="https://line.me/ti/p/~godjilaza" target="_blank">💬 แอด LINE สั่งทดลอง 1 คลิป — ฿1,500 ↗</a>
+      <button onclick="navigator.clipboard.writeText('godjilaza');this.textContent='✅ คัดลอก LINE ID: godjilaza แล้ว!'" style="cursor:pointer;background:var(--card2);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:12px 18px;font-weight:700;font-size:14px;">📋 คัดลอก LINE ID: godjilaza</button>
+    </div>
+    <div style="font-size:13px;color:var(--muted);margin-top:10px;">
+      *เปิดเผยการใช้เครื่องมือ AI อย่างโปร่งใสตามนโยบายแพลตฟอร์ม • เริ่มนับเวลาส่งงานหลังได้รับข้อมูลครบถ้วน • ไม่มีการันตียอดวิวปลอม
+    </div>
+  </section>
+
+  <section class="cross-sell">
+    <div>
+      <strong style="font-size:16px;">⚡ อยากมีโปรแกรมผลิตคลิปสั้น AI ใช้เองในเครื่องตลอดชีพ (ไม่เสียรายเดือน)?</strong>
+      <div style="color:var(--muted);font-size:13.5px;">ดู <strong>ClipForge Local v1.0</strong> ซอฟต์แวร์ออฟไลน์ จ่ายครั้งเดียว $39 (~1,350 บาท) รับไฟล์ทันทีผ่าน Gumroad</div>
+    </div>
+    <a class="btn btn-secondary" href="https://phakoon.gumroad.com/l/clipforge-local" target="_blank">ดู ClipForge Local ($39) ↗</a>
+  </section>
+
+  <footer>
+    Unseen Logic Studio • ติดต่อสั่งผลิตคลิปสั้น LINE ID: godjilaza • <a href="th.html" style="color:#22d3ee;">ดูโปรแกรม ClipForge Local</a>
+  </footer>
+</div>
+</body>
+</html>
